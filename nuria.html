@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#251824"><title>Un diciembre para ti · Nuria</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{--bg:#251824;--cream:#f9edda;--gold:#e8bc87;--muted:#c6b7bf;--line:#ffffff21;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font:16px/1.6 var(--sans);min-height:100vh}body:before{content:'';position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 13% 5%,#843d5140,transparent 50%),radial-gradient(ellipse at 100% 65%,#21534c35,transparent 50%),linear-gradient(160deg,#251824,#171a23)}button{font:inherit;cursor:pointer}button:focus-visible,summary:focus-visible{outline:3px solid #ffdaa5;outline-offset:5px}button:disabled{cursor:default}header{max-width:1280px;margin:auto;padding:26px 5vw;display:flex;justify-content:space-between;gap:20px;align-items:center;border-bottom:1px solid var(--line)}.wordmark{font:13px var(--sans);text-transform:uppercase;letter-spacing:.22em}.wordmark span{color:var(--gold);margin-right:12px}.header-date{font-size:13px;color:var(--muted)}.wrap{max-width:1280px;padding:0 5vw;margin:auto}.hero{position:relative;padding:65px 0 42px;text-align:center}.eyebrow{text-transform:uppercase;letter-spacing:.25em;color:var(--gold);font-size:11px;font-weight:700}h1{font:500 clamp(43px,6.4vw,84px)/1.12 var(--serif);letter-spacing:-.045em;margin:19px auto 22px}h1 em{font-weight:500;color:#f0bfa9}.intro{font-size:16px;color:var(--muted);max-width:470px;margin:0 auto}.constellation{position:absolute;width:115px;height:115px;top:80px;color:var(--gold);opacity:.8;animation:float 7s ease-in-out infinite}.constellation.left{left:1%}.constellation.right{right:1%;animation-delay:-3s}.star{display:inline-block;color:var(--gold);animation:twinkle 4s ease-in-out infinite}.daily{display:flex;justify-content:space-between;align-items:center;gap:20px;background:#ffffff05;border:1px solid var(--line);padding:19px 23px;border-radius:14px;margin:0 0 25px}.daily-title{font:500 21px var(--serif);margin:0 0 4px}.daily-caption{font-size:13px;color:var(--muted);margin:0}.progress{display:flex;gap:12px;align-items:center;flex-shrink:0;font-size:13px;color:var(--gold)}.progress-track{width:100px;height:3px;background:#ffffff18;border-radius:3px;overflow:hidden}.progress-track i{display:block;height:100%;background:var(--gold);transition:width .7s}.calendar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:17px;padding-bottom:42px}.gift{position:relative;width:100%;height:185px;border:1px solid #ffffff1c;border-radius:10px;isolation:isolate;color:var(--cream);padding:0;overflow:hidden;background:var(--c);box-shadow:0 5px 0 #0002,0 10px 30px #0001;transition:transform .3s,border-color .3s,box-shadow .3s;animation:appear .7s backwards;animation-delay:calc(var(--i)*25ms)}.gift:not(:disabled):hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 15px 35px #0004;border-color:#e8bc8777}.gift:before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 5% 0%,#ffffff0d,transparent 55%)}.gift.locked{filter:saturate(.67);opacity:.72}.gift.locked:hover{opacity:1}.ribbon-v{position:absolute;inset:0 auto 0 50%;width:17px;transform:translateX(-50%);background:var(--r);opacity:.28}.ribbon-h{position:absolute;inset:34px 0 auto;height:13px;background:var(--r);opacity:.28}.gift-number{position:absolute;inset:67px 0 auto;font:500 49px/1 var(--serif);text-align:center;letter-spacing:-.055em;text-shadow:0 2px 10px #0003}.gift-status{position:absolute;bottom:14px;left:6px;right:6px;text-transform:uppercase;font-size:9px;letter-spacing:.16em;display:flex;justify-content:center;align-items:center;gap:6px}.gift-status svg{width:10px;height:10px;fill:none;stroke:currentColor;stroke-width:1.5}.gift.today{border:1px solid var(--gold);box-shadow:0 0 0 3px #e8bc8710,0 10px 40px #e8bc8710}.gift.today .gift-status{color:#ffe1b5}.gift.today:after{content:'';position:absolute;inset:-100%;background:linear-gradient(115deg,transparent 43%,#fff1 49%,transparent 55%);animation:sheen 6s ease-in-out infinite;pointer-events:none}.gift.opened{background:#ffffff05!important;border-style:dashed;box-shadow:none}.gift.opened .ribbon-v,.gift.opened .ribbon-h,.gift.opened .bow{opacity:.12}.gift.opened .gift-number{color:var(--gold)}.bow{position:absolute;top:14px;left:50%;width:60px;height:30px;transform:translateX(-50%);color:var(--r)}.bow:before,.bow:after{content:'';position:absolute;width:27px;height:18px;border:2px solid currentColor;top:3px;border-radius:70% 70% 10% 70%;transform:rotate(20deg);left:2px}.bow:after{left:29px;transform:rotate(-20deg) scaleX(-1)}.bow i{position:absolute;left:26px;top:13px;width:8px;height:8px;background:currentColor;border-radius:50%}.gift-ornament{position:absolute;right:12px;top:66px;font-size:15px;opacity:.4}.gift.pattern-1{background-image:repeating-linear-gradient(135deg,transparent 0 15px,#ffffff04 15px 17px)}.gift.pattern-2{background-image:radial-gradient(#ffffff10 .8px,transparent 1px);background-size:13px 13px}.gift.pattern-3{background-image:repeating-linear-gradient(90deg,transparent 0 24px,#ffffff04 24px 25px)}.legend{display:flex;justify-content:center;gap:25px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:40px}.legend span:before{content:'';display:inline-block;width:7px;height:7px;border:1px solid var(--muted);border-radius:2px;margin-right:8px}.legend span:first-child:before{border-color:var(--gold);background:var(--gold)}footer{padding:24px 0 35px;border-top:1px solid var(--line);text-align:center;font-size:12px;color:var(--muted)}footer .signature{font:italic 23px var(--serif);color:var(--cream);margin:8px}details{margin:20px auto 0;max-width:600px;font-size:12px}summary{cursor:pointer}details p{line-height:1.7}dialog{border:1px solid #e8bc874d;background:#2a1f2b;color:var(--cream);border-radius:20px;padding:0;max-width:540px;width:calc(100% - 34px);box-shadow:0 30px 120px #000a;overflow:visible}dialog::backdrop{background:#0d0d17d9;backdrop-filter:blur(9px)}dialog[open]{animation:modal-in .45s both}.modal-inner{position:relative;padding:32px 40px 35px;text-align:center;overflow:hidden;border-radius:20px;background:radial-gradient(ellipse at 50% 15%,#bb746526,transparent 60%)}.close{position:absolute;top:13px;right:15px;display:grid;place-items:center;width:35px;height:35px;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--cream);font-size:23px;z-index:3}.modal-day{font:12px var(--sans);letter-spacing:.2em;color:var(--gold);text-transform:uppercase;margin:8px 0 22px}.mini-box{width:95px;height:85px;position:relative;margin:45px auto 25px;perspective:500px}.box-base{position:absolute;bottom:0;width:85px;height:60px;left:5px;background:linear-gradient(130deg,#985467,#6b394e);border:1px solid #daa78955;border-radius:3px}.box-base:before{content:'';position:absolute;width:15px;height:100%;left:34px;background:#e1b88a}.box-lid{position:absolute;bottom:53px;left:0;width:95px;height:22px;background:#b77280;border:1px solid #e5b59d66;border-radius:3px;transform-origin:0 50%;z-index:2}.box-lid:before{content:'';position:absolute;width:15px;height:100%;left:39px;background:#e1b88a}.opening .box-lid{animation:open-lid 1s .12s both}.box-light{position:absolute;inset:-35px;background:radial-gradient(ellipse,#f5d7a44d,transparent 65%);opacity:0}.opening .box-light{animation:light 1.2s both}.clue-area{animation:appear .65s .6s backwards}.clue-area h2{font:500 29px/1.3 var(--serif);margin:14px 0 19px}.clue{font:500 24px/1.55 var(--serif);margin:0;color:#ffead5;white-space:pre-line}.box-instruction{font-size:13px;color:var(--muted);margin:23px 0}.primary{background:var(--cream);color:#33232e;border:0;border-radius:7px;padding:12px 22px;font-size:14px;font-weight:600}.secondary-message{font-size:14px;color:var(--muted);line-height:1.8}.confetti{position:absolute;top:40%;left:50%;width:5px;height:9px;background:var(--pc);pointer-events:none;animation:confetti 1.4s ease-out both;transform-origin:center}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#f9edda;color:#33232e;padding:13px 22px;border-radius:8px;box-shadow:0 8px 30px #0005;z-index:10;max-width:90%;font-size:13px}.demo-banner{background:#f1c484;color:#33232e;text-align:center;font-size:13px;padding:10px}.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:-1}.snow i{position:absolute;top:-20px;left:var(--x);font-size:var(--s);color:#f9edda55;animation:snowfall var(--d) linear infinite;animation-delay:var(--delay)}@keyframes snowfall{to{transform:translate(30px,110vh) rotate(120deg)}}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}@keyframes float{50%{transform:translateY(-10px) rotate(4deg)}}@keyframes twinkle{50%{opacity:.35;transform:scale(.85)}}@keyframes sheen{0%,65%{translate:-50% 0}100%{translate:50% 0}}@keyframes modal-in{from{opacity:0;transform:translateY(20px) scale(.95)}to{opacity:1;transform:none}}@keyframes open-lid{to{transform:translate(-24px,-42px) rotate(-24deg)}}@keyframes light{40%,100%{opacity:1}}@keyframes confetti{from{transform:translate(0,0) rotate(0);opacity:1}to{transform:translate(var(--px),var(--py)) rotate(var(--pr));opacity:0}}@media(max-width:1050px){.calendar{grid-template-columns:repeat(4,minmax(0,1fr))}.constellation{width:70px}.gift{height:180px}}@media(max-width:600px){header{padding:20px 6vw}.wordmark{font-size:10px;letter-spacing:.13em}.header-date{font-size:11px}.wrap{padding:0 6vw}.hero{padding:42px 0 30px}.constellation{display:none}h1{font-size:48px}.intro{font-size:14px;max-width:300px}.daily{padding:16px;align-items:flex-start;gap:12px;flex-direction:column}.daily-title{font-size:20px}.progress{width:100%;justify-content:space-between}.progress-track{width:65%}.calendar{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.gift{height:145px}.gift-number{font-size:40px;top:62px}.gift-status{font-size:8px;letter-spacing:.08em;bottom:12px}.gift-ornament{display:none}.modal-inner{padding:30px 23px}.clue{font-size:22px}.clue-area h2{font-size:27px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.snow{display:none}.opening .box-lid{transform:translate(-24px,-42px) rotate(-24deg)}.clue-area{opacity:1}}
+
+.final-confirm h2{font:500 31px/1.3 var(--serif);margin:18px 0}.final-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}.back-button{border:1px solid var(--line);background:transparent;color:var(--cream);padding:12px 20px;border-radius:7px}.envelope{width:135px;height:85px;margin:26px auto 35px;position:relative;background:#c39488;border-radius:5px;box-shadow:0 10px 30px #0004}.envelope:before{content:'';position:absolute;inset:0;clip-path:polygon(0 0,50% 63%,100% 0);background:#e8c4ad}.envelope:after{content:'';position:absolute;inset:0;clip-path:polygon(0 100%,0 20%,50% 68%,100% 20%,100% 100%);background:#d6aa96}.envelope span{position:absolute;z-index:2;left:50%;top:48%;transform:translate(-50%,-50%);font:25px Georgia;color:#754351;background:#f4d8c2;border-radius:50%;width:35px;height:35px;line-height:35px}dialog:has(.letter-page){max-width:800px}.modal-inner.letter-modal{padding:24px;max-height:88dvh;overflow-y:auto;background:#30212b}.letter-page{background:#fbf0dc;color:#45352e;padding:55px 55px 32px;border-radius:4px;text-align:left;box-shadow:0 10px 40px #0004;animation:appear .7s both;border-top:4px solid #ba8275}.letter-page h2{font:italic 500 43px/1.2 var(--serif);color:#6c3f44;margin:15px 0 30px}.letter-kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#946957}.letter-copy{font:18px/1.95 Georgia,serif}.letter-copy p{margin:0 0 23px}.letter-signature{font:italic 28px/1.5 var(--serif);color:#8b4c55}.letter-heart{font:40px Georgia;text-align:center;color:#a96b73}.letter-done{margin:24px auto 8px}.letter-modal>.close{position:sticky;display:grid;float:right;top:0;right:0;background:#30212b;box-shadow:0 2px 10px #0002;margin:-10px -10px -25px 0}.letter-modal:after{content:'';display:block;clear:both}@media(max-width:600px){.modal-inner.letter-modal{padding:12px}.letter-page{padding:38px 23px 25px}.letter-copy{font-size:17px;line-height:1.85}.letter-page h2{font-size:35px}.final-confirm h2{font-size:27px}}
+</style></head><body>
+<div id="demo"></div><div class="snow" aria-hidden="true" id="snow"></div>
+<header><div class="wordmark"><span>✧</span> Diciembre, contigo</div><div class="header-date" id="date-label"></div></header>
+<main class="wrap"><section class="hero"><svg class="constellation left" viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M50 5Q51 49 94 50Q51 51 50 95Q49 51 6 50Q49 49 50 5Z" stroke="currentColor"/><path d="M18 8v16M10 16h16M84 75v14M77 82h14" stroke="currentColor"/></svg><div class="eyebrow">Del 1 al 24 de diciembre · 2026</div><h1>Nuria, un diciembre<br><em>para ti.</em></h1><p class="intro">Veinticuatro cajitas. Una pista cada día.<br>El resto lo descubres tú.</p><svg class="constellation right" viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M50 10v80M10 50h80M22 22l56 56M22 78l56-56M50 10l-7 12m7-12 7 12M90 50l-12-7m12 7-12 7M50 90l7-12m-7 12-7-12M10 50l12 7m-12-7 12-7" stroke="currentColor"/></svg></section>
+<section class="daily" aria-label="Estado del calendario"><div><h2 class="daily-title" id="daily-title"></h2><p class="daily-caption" id="daily-caption"></p></div><div class="progress"><span id="count">0 / 24</span><div class="progress-track"><i id="progress"></i></div></div></section>
+<section class="calendar" id="calendar" aria-label="Las 24 cajitas de Nuria"></section><div class="legend"><span>Tu próxima sorpresa</span><span>Por descubrir</span><span>Ya abierta</span></div>
+<footer><span class="star" aria-hidden="true">✧</span><p class="signature">De Samuel, para ti.</p><p>Un poquito de ilusión, todos los días.</p><details><summary>Cómo funciona</summary><p>Cada día se desbloquea su cajita, según la fecha de Madrid. Las de días anteriores aparecen abiertas automáticamente y sus pistas se pueden releer siempre, aunque cierres esta página o se borre el guardado. Las de días futuros siguen cerradas. El navegador intenta recordar si ya has abierto la de hoy; si no puede guardarlo, podrás volver a ver la misma sorpresa, pero no adelantar regalos.</p></details></footer></main>
+<dialog id="modal" aria-labelledby="modal-title"><div class="modal-inner" id="modal-inner"></div></dialog><div class="toast" id="toast" role="status" hidden></div>
+<script>
+// Los 24 regalos están definidos. Versión de revisión sin bloqueo de fechas.
+// Solo clue se muestra a Nuria. gift sirve como registro para preparar las cajas.
+const GIFTS=[
+  {
+    "day": 1,
+    "gift": "Calendario digital de adviento",
+    "clue": "Tu primer regalo es este calendario.\nUna pequeña sorpresa cada día,\nhasta llegar a Navidad.",
+    "digital": true
+  },
+  {
+    "day": 2,
+    "gift": "Cargador de iPhone",
+    "clue": "Para cuando tú estés\ncon poca batería,\nque él no lo esté."
+  },
+  {
+    "day": 3,
+    "gift": "Chuches de sandía",
+    "clue": "No es tan dulce como yo,\npero se intenta…"
+  },
+  {
+    "day": 4,
+    "gift": "Funda para el iPhone 16",
+    "clue": "Lo llevas a todas partes.\nHoy le toca cambiar de ropa."
+  },
+  {
+    "day": 5,
+    "gift": "Camiseta",
+    "clue": "Un triple que me he tirado…\na ver si entra."
+  },
+  {
+    "day": 6,
+    "gift": "Vale por ir a los bolos",
+    "clue": "Diez de pie. Una oportunidad.\nAunque ya sabemos quién va a ganar…"
+  },
+  {
+    "day": 7,
+    "gift": "Vaselina",
+    "clue": "Para esos días en los que\na mí se me olvide…\nya sé a quién pedírsela."
+  },
+  {
+    "day": 8,
+    "gift": "Lienzo",
+    "clue": "Una oportunidad de que algo\nen tu nueva habitación\nhable de ti."
+  },
+  {
+    "day": 9,
+    "gift": "Parches para los ojos",
+    "clue": "Dos pequeños descansos\npara una mirada que me sé de memoria."
+  },
+  {
+    "day": 10,
+    "gift": "Llavero o cadena con la B",
+    "clue": "Una sola letra.\nY tú ya sabes por qué."
+  },
+  {
+    "day": 11,
+    "gift": "Palomitas",
+    "clue": "Una excusa perfecta\npara peli y mantita."
+  },
+  {
+    "day": 12,
+    "gift": "Pack de Rituals",
+    "clue": "Hoy lo cotidiano\nse convierte en un pequeño ritual.\nToca un rato para ti."
+  },
+  {
+    "day": 13,
+    "gift": "Vale por Grosso Napoletano",
+    "clue": "Nuestra próxima cita\ntiene acento italiano\ny se comparte en porciones."
+  },
+  {
+    "day": 14,
+    "gift": "Chocolate blanco",
+    "clue": "Hoy decidió\nvestirse de blanco."
+  },
+  {
+    "day": 15,
+    "gift": "Calcetines calentitos",
+    "clue": "Para esta época del año,\nen la que el frío se cuela\nhasta en los pies."
+  },
+  {
+    "day": 16,
+    "gift": "Llavero de fantasmitas",
+    "clue": "Para seguir siendo casa,\nhasta que nos veamos\nentrando en la nuestra."
+  },
+  {
+    "day": 17,
+    "gift": "Mascarilla morada de Druni",
+    "clue": "Hoy toca ponerle una pausa al día\ny dedicarle unos minutos\na esa carita."
+  },
+  {
+    "day": 18,
+    "gift": "Vale por un McFlurry",
+    "clue": "Hace frío, pero eso nunca\nha sido un impedimento.\nYa sé de qué y con qué lo quieres."
+  },
+  {
+    "day": 19,
+    "gift": "Entradas para el Circo del Agua",
+    "clue": "Esta vez no miraremos\nsolo al escenario.\nEl agua también tiene algo que contar."
+  },
+  {
+    "day": 20,
+    "gift": "Escape room personalizado",
+    "clue": "Emma dejó una última pista.\nCinco personas tienen algo que ocultar.\nInspectora, el caso es tuyo."
+  },
+  {
+    "day": 21,
+    "gift": "Cojín térmico para la regla",
+    "clue": "Para esos días del mes\nen los que un poquito de calor\npuede hacer mucho."
+  },
+  {
+    "day": 22,
+    "gift": "Diadema de pelo",
+    "clue": "No va en las llaves,\npero también tiene una misión:\nque no se te escape nada\ncuando el día se despeine.",
+    "ready": true
+  },
+  {
+    "day": 23,
+    "gift": "Vinilo de Recycled J",
+    "clue": "Da vueltas sin irse a ningún sitio\ny te lo sabes de memoria."
+  },
+  {
+    "day": 24,
+    "gift": "Carta",
+    "clue": "Esto no se enchufa,\nno se gasta y no se cambia.\nSolo quería que lo tuvieras.",
+    "digital": true
+  }
+];
+const DEMO=false;
+const STORE='adviento-nuria-2026'+(DEMO?'-demo':'');
+const palette=[['#704553','#eac8ae'],['#30534f','#9bcbc0'],['#6b4e36','#e7c9a0'],['#49405f','#c2b0d3'],['#39495b','#a9c4d8'],['#76443f','#e6bca0']];
+let state={opened:[],lastOpenedDate:null};try{const s=JSON.parse(localStorage.getItem(STORE));if(s&&Array.isArray(s.opened)){state.opened=[...new Set(s.opened.filter(n=>Number.isInteger(n)&&n>=1&&n<=24))];state.lastOpenedDate=s.lastOpenedDate||null}}catch{}
+function today(){if(DEMO)return '2026-12-24';return new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())}
+function scheduled(day){return '2026-12-'+String(day).padStart(2,'0')}
+function available(g){return g.ready!==false&&scheduled(g.day)<=today()}
+function dailyUsed(){return !DEMO&&state.lastOpenedDate===today()}
+function save(){try{localStorage.setItem(STORE,JSON.stringify(state))}catch{toast('Este navegador no permite guardar el progreso. Mantén esta página abierta.')}}
+const $=s=>document.querySelector(s);const escapeHtml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lock='<svg viewBox="0 0 12 14" aria-hidden="true"><rect x="1" y="6" width="10" height="7" rx="2"/><path d="M3 6V4a3 3 0 016 0v2"/></svg>';
+function restorePastDays(){const date=today();const past=GIFTS.filter(g=>g.ready!==false&&scheduled(g.day)<date).map(g=>g.day);state.opened=[...new Set([...state.opened.filter(d=>scheduled(d)<=date),...past])].sort((a,b)=>a-b);try{localStorage.setItem(STORE,JSON.stringify(state))}catch{}}
+function render(){restorePastDays();const date=today(),next=GIFTS.find(g=>available(g)&&!state.opened.includes(g.day));$('#count').textContent=state.opened.length+' / 24';$('#progress').style.width=state.opened.length/24*100+'%';$('#date-label').textContent=DEMO?'Vista previa':new Intl.DateTimeFormat('es-ES',{timeZone:'Europe/Madrid',day:'numeric',month:'long'}).format(new Date());
+let title,caption;if(date<'2026-12-01'){title='Lo bueno empieza el 1 de diciembre.';caption='Las cajitas están listas. Solo falta que llegue el día.'}else if(dailyUsed()){title='La sorpresa de hoy ya es tuya.';caption='Mañana te espera otra. Puedes volver a leer las pistas abiertas.'}else if(next){title='Hay una cajita esperando por ti.';caption='Abre el día '+next.day+' y sigue su pista hasta tu regalo.'}else if(state.opened.length===24){title='Veinticuatro días, contigo.';caption='Puedes volver a leer todas tus pistas y la carta cuando quieras.'}else{title='Por hoy, todos los secretos están guardados.';caption='Vuelve mañana para descubrir el siguiente.'}$('#daily-title').textContent=title;$('#daily-caption').textContent=caption;
+$('#calendar').innerHTML=GIFTS.map((g,i)=>{const opened=state.opened.includes(g.day),future=scheduled(g.day)>date,isNext=next?.day===g.day&&!dailyUsed()&&!opened;const status=opened?'Volver a ver':future?'Aún es pronto':g.ready===false?'Próximamente':dailyUsed()?'Hasta mañana':isNext?'Ábreme':'Disponible';const col=palette[(i*5+Math.floor(i/4))%palette.length];return '<button type="button" class="gift pattern-'+i%4+(opened?' opened':future||dailyUsed()?' locked':'')+(isNext?' today':'')+'" style="--c:'+col[0]+';--r:'+col[1]+';--i:'+i+'" data-day="'+g.day+'" aria-label="Día '+g.day+'. '+status+'"><span class="ribbon-v" aria-hidden="true"></span><span class="ribbon-h" aria-hidden="true"></span><span class="bow" aria-hidden="true"><i></i></span><span class="gift-number">'+String(g.day).padStart(2,'0')+'</span><span class="gift-ornament" aria-hidden="true">'+(i%2?'✦':'✧')+'</span><span class="gift-status">'+(future?lock:'')+status+'</span></button>'}).join('');document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>openDay(Number(b.dataset.day)))}
+function toast(t){$('#toast').textContent=t;$('#toast').hidden=false;clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('#toast').hidden=true,4500)}
+function openDay(day){const g=GIFTS.find(g=>g.day===day),opened=state.opened.includes(day);if(scheduled(day)>today()){toast('Un poquito de paciencia: esta cajita se abre el '+day+' de diciembre.');return}if(!opened&&g.ready===false){toast('Este secreto todavía se está preparando.');return}if(!opened&&dailyUsed()){toast('Ya has abierto una cajita nueva hoy. Mañana seguimos.');return}if(day===24){showLastConfirmation();return}if(!opened){state.opened.push(day);state.lastOpenedDate=today();save();render()}showClue(g,!opened)}
+
+const FINAL_LETTER=["Hola, Nuria.","Bueno, llegó el día. Después de hacerte abrir cajas, adivinar pistas y aguantar mis tonterías durante todo diciembre, por lo que sea me faltaba lo de ponerme un poco cursi :) . Esta vez no tienes que adivinar nada. Solo quería sentarme un rato y escribirte lo que a veces tengo muy claro en la cabeza y luego no siempre sé decirte como me gustaría.","Cuando pensé en hacerte este calendario me hacía ilusión imaginar la cara que pondrías con cada regalo. No por lo que hubiera dentro, sino por tener una excusa para sacarte una sonrisa cada día. Desde una tontería de las que puedes llevar en el bolso hasta un plan juntos. Al final, lo que más ganas tengo de regalarte sigue siendo tiempo contigo.","Se que este ultimo año ha sido el mas duro de todos sin diferencia, ya sea por una cosa u otra. Tengo arrepentimiento, culpa y dolor en mi. No siempre puedo ser el novio excelente, ni quiero venderte una vida en la que todo salga perfecto. Lo que sí quiero es aprender a cuidarnos cada vez mejor, escucharte, contarte mis cosas y que tú sientas que puedes contarme las tuyas. Que sigamos teniendo ganas de buscarnos después de un día complicado y de celebrar juntos hasta las cosas pequeñas. Que eso de ser casa no se quede solo en una frase bonita de un llavero.","Gracias por todos los recuerdos que ya tenemos y por los que todavía no sabemos que van a llegar. Por las risas, por el cariño y por dejarme compartir la vida contigo. Ojalá dentro de unos años nos acordemos de este calendario y nos riamos de las pistas que te puse. Yo seguramente seguiré diciendo que ya sabía quién iba a ganar a los bolos jeje.","Se acaban las cajitas, pero a mí me quedan muchas ganas de seguir haciendo planes contigo, de seguir conociéndote y de seguir eligiéndonos en el día a día.","Feliz Navidad, bicho.\nOjalá siempre.","Te quiero,\ns."];
+function showLastConfirmation(){const m=$('#modal-inner');m.className='modal-inner final-confirm';m.innerHTML='<button class="close" aria-label="Cerrar">×</button><p class="modal-day">24 de diciembre · La última cajita</p><div class="envelope" aria-hidden="true"><span>♡</span></div><div class="eyebrow">Antes de seguir…</div><h2 id="modal-title">¿Estás segura de que quieres llegar al último día?</h2><p class="secondary-message">Esta vez no hay una pista.<br>Hay algo que quería decirte yo.</p><div class="final-actions"><button class="primary" id="read-letter">Sí, quiero abrirlo</button><button class="back-button" id="not-yet">Todavía no</button></div>';m.querySelector('.close').onclick=()=>$('#modal').close();$('#not-yet').onclick=()=>$('#modal').close();$('#read-letter').onclick=()=>{const g=GIFTS.find(g=>g.day===24);if(!state.opened.includes(24)){if(!available(g)||dailyUsed()){toast('Todavía no es el momento de esta cajita.');$('#modal').close();return}state.opened.push(24);state.lastOpenedDate=today();save();render()}showFinalLetter()};$('#modal').showModal();$('#not-yet').focus()}
+function showFinalLetter(){const m=$('#modal-inner');m.className='modal-inner letter-modal';m.innerHTML='<button class="close" aria-label="Cerrar carta">×</button><article class="letter-page"><div class="letter-kicker">24 de diciembre de 2026</div><h2 id="modal-title">Para ti, Nuria.</h2><div class="letter-copy">'+FINAL_LETTER.map((p,i)=>'<p class="'+(i===FINAL_LETTER.length-1?'letter-signature':'')+'">'+escapeHtml(p).replaceAll('\n','<br>')+'</p>').join('')+'</div><div class="letter-heart" aria-hidden="true">♡</div></article><button class="primary letter-done" id="close-letter">Guardar este ratito</button>';m.querySelector('.close').onclick=()=>$('#modal').close();$('#close-letter').onclick=()=>$('#modal').close();m.scrollTop=0;m.querySelector('.close').focus()}
+
+function showClue(g,animate){$('#modal-inner').className='modal-inner'+(animate?' opening':'');$('#modal-inner').innerHTML='<button class="close" aria-label="Cerrar pista">×</button><p class="modal-day">Día '+String(g.day).padStart(2,'0')+' · Diciembre</p><div class="mini-box" aria-hidden="true"><div class="box-light"></div><div class="box-base"></div><div class="box-lid"></div></div><div class="clue-area"><div class="eyebrow">Una pista para ti</div><h2 id="modal-title">Tu sorpresa de hoy…</h2><p class="clue">'+escapeHtml(g.clue)+'</p><p class="box-instruction">'+(g.digital?'Este regalo ya está en tus manos. Mañana llega la siguiente pista.':'Ahora busca la caja física con el número <strong>'+g.day+'</strong>.')+'</p><button class="primary" id="got-it">'+(g.digital?'Que empiece diciembre':'Voy a buscarla')+'</button></div>';$('#modal-inner .close').onclick=()=>$('#modal').close();$('#got-it').onclick=()=>$('#modal').close();if(animate){for(let i=0;i<25;i++){const p=document.createElement('i');p.className='confetti';p.style.cssText='--pc:'+['#e8bc87','#dda3af','#aad2c4','#f8ead8'][i%4]+';--px:'+Math.round(Math.cos(i)*180)+'px;--py:'+Math.round(Math.sin(i)*150-40)+'px;--pr:'+(i*57)+'deg;animation-delay:.35s';$('#modal-inner').append(p)}}$('#modal').showModal();$('#modal-inner .close').focus()}
+$('#modal').addEventListener('click',e=>{if(e.target===$('#modal')){const r=$('#modal').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('#modal').close()}});
+$('#snow').innerHTML=Array.from({length:14},(_,i)=>'<i style="--x:'+(i*7.3)+'%;--s:'+(i%3+3)+'px;--d:'+(18+i%7*3)+'s;--delay:-'+(i*3)+'s">✦</i>').join('');
+if(DEMO)$('#demo').innerHTML='<div class="demo-banner">Vista previa para Samuel · Puedes probar todas las pistas. El calendario real no cambia.</div>';
+render();setInterval(render,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});
+</script></body></html>
+
+
+
+
